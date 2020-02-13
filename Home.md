@@ -1,1 +1,1 @@
-Welcome to the SLO_UGV wiki!
+Welcome to the SLO UGV wiki!
