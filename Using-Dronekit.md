@@ -1,1 +1,0 @@
-https://dronekit-python.readthedocs.io/en/latest/automodule.html
