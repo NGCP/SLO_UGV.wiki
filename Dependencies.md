@@ -8,7 +8,7 @@ This is the version of Python we use. You can access the download page [here](ht
 
 ## DroneKit
 
-DroneKit allows us to command the vehicle over MAVLink and helps us get parameters like state information, vehicle movement, etc. Although originally written for use with drones, it can be used similarly with ArduRover to command a ground vehicle. It also provides a simple way to create and send custom MAVLink messages to the vehicle, useful for setting the servo motors for finer movement. You can find documentation [here](https://dronekit-python.readthedocs.io/en/latest/about/overview.html). 
+DroneKit allows us to command the vehicle over MAVLink and helps us get parameters like state information, vehicle movement, etc. Although originally written for use with drones, it can be used similarly with ArduRover to command a ground vehicle. It also provides a simple way to create and send custom MAVLink messages to the vehicle, useful for setting the servo motors for finer movement. You can find documentation [here.](https://dronekit-python.readthedocs.io/en/latest/automodule.html)
 
 To install, run `pip3 install dronekit --user`, and ensure you're downloading using Python 3.7, not Python 2.
 
@@ -42,4 +42,4 @@ To install, refer to [this installation page](https://ardupilot.github.io/MAVPro
 ## msgpack
 Used for compressing and decompressing JSON messages to/from GCS.
 
-To install, run `pip3 install msgpack`
+To install, run `pip3 install msgpack`.
