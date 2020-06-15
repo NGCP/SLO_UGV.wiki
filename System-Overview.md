@@ -1,7 +1,15 @@
-The navigation software was initially tested with the Raspberry PI and PixHawk attached to an RC car (Traxxas Stampede VXL) as a test vehicle. Rather than write our own custom firmware to control the vehicle motors, we send MAVLink commands programmed from the Raspberry PI to the Pixhawk controller. Although the Pixhawk is typically used as a flight controller for drones and other aerial vehicles, we were still able to utilize its navigation and mission planning functionalities with the ground version of the ArduPilot firmware, ArduRover. The Pixhawk runs the ArduRover firmware that interfaces with the vehicle motors. In order to program the MAVLink commands on the Raspberry PI, we used the Python API Dronekit. This library allows for simple programming of go-to commands to waypoints that are assigned as the vehicle traverses the course to its target coordinate.
+## Navigation
+The navigation software was initially tested with the Raspberry Pi and PixHawk attached to an RC car. Rather than write our own custom firmware to control the vehicle motors, we send MAVLink commands from the Raspberry Pi to the Pixhawk controller through the Python library DroneKit. Although the Pixhawk is typically used as a flight controller for drones and other aerial vehicles, we are still able to utilize its navigation and mission planning functionalities with the ground vehicle version of the ArduPilot firmware, ArduRover.
 
-The DIGI Xbee Python library was used to send and receive messages with the XBee radio. Upon start-up of the vehicle script, BUGV will send a Connect message to GCS to establish the mission. Throughout the mission, BUGV will continue to send Update messages to GCS with information such as vehicle heading, location, battery status, etc. All messages will be properly formatted JSON strings following the format defined by GCS.
+## Communication
+The Digi Xbee Python library is used to send and receive messages with the XBee radio. Upon start-up of the vehicle script, BUGV will send a Connect message to GCS to establish the mission. Throughout the mission, BUGV will continue to send Update messages to GCS with information such as vehicle heading, location, battery status, etc. All messages will be properly formatted JSON strings following the format defined by GCS.
 
-In addition to this, we enlisted the help of a Computer Engineering Capstone team to design and integrate the sensor system and handle the case of a GPS-denied situation, in which a
+## Key Hardware
+* **Traxxas Stampede VXL** - RC Monster Truck turned autonomous, used for testing
+* **Pixhawk** - Flight controller that runs ArduRover firmware, interfaces with the vehicle motors and handles navigation, including accelerometer, GPS, and compass information.
+* **Raspberry Pi** - Computer running the main program.
 
-Simultaneous Localization and Mapping (SLAM) algorithm would have to be utilized. This system is detailed below.
+## Key Software
+* **ArduPilot** - Firmware for autonomous control of vehicles, runs on the Pixhawk. We use the ground version, ArduRover. You can program missions, set waypoints, set servos and throttle speed; we do this by sending MAVLink messages through DroneKit.
+* **DroneKit** - This Python library allows for simple programming of missions and go-to commands to waypoints, which are translated into MAVLink commands sent to the Pixhawk. You can also write and send custom MAVLink messages, useful for setting the servo motors for finer movement. 
+* **MAVLink** - Messaging protocol for communicating with small unmanned vehicles. This is how we communicate and send commands to the Pixhawk.
