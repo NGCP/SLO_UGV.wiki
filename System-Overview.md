@@ -10,6 +10,6 @@ The Digi Xbee Python library is used to send and receive messages with the XBee 
 * **Raspberry Pi** - Computer running the main program.
 
 ## Key Software
-* **ArduPilot** - Firmware for autonomous control of vehicles, runs on the Pixhawk. We use the ground version, ArduRover. You can program missions, set waypoints, set servos and throttle speed; we do this by sending MAVLink messages through DroneKit.
-* **DroneKit** - This Python library allows for simple programming of missions and go-to commands to waypoints, which are translated into MAVLink commands sent to the Pixhawk. You can also write and send custom MAVLink messages, useful for setting the servo motors for finer movement. 
-* **MAVLink** - Messaging protocol for communicating with small unmanned vehicles. This is how we communicate and send commands to the Pixhawk.
+* [**ArduPilot**](https://ardupilot.org/dev/index.html) - Firmware for autonomous control of vehicles, runs on the Pixhawk. We use the ground version, [ArduRover](https://ardupilot.org/rover/index.html). You can program missions, set waypoints, set servos and throttle speed; we do this by sending MAVLink messages through DroneKit.
+* [**DroneKit**](https://dronekit-python.readthedocs.io/en/latest/about/overview.html) - This Python library allows for simple programming of missions and go-to commands to waypoints, which are translated into MAVLink commands sent to the Pixhawk. You can also write and send custom MAVLink messages, useful for setting the servo motors for finer movement. 
+* [**MAVLink**](https://ardupilot.org/dev/docs/mavlink-commands.html) - Messaging protocol for communicating with small unmanned vehicles. This is how we communicate and send commands to the Pixhawk. DroneKit handles all MAVLink message sending for us. [List of MAVLink rover mission commands.](https://ardupilot.org/rover/docs/common-mavlink-mission-command-messages-mav_cmd.html)
